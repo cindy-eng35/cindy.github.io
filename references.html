@@ -325,7 +325,7 @@ a {color:#446F98}
 @media(max-width:800px){.v12-report-outline{grid-template-columns:repeat(2,minmax(0,1fr))}.v12-two-col{grid-template-columns:1fr}}
 @media(max-width:480px){.v12-report-outline{grid-template-columns:repeat(2,minmax(0,1fr))}.v12-summary{padding:15px}.v12-report-outline a{padding:10px;font-size:10px}}
 </style>
-<link href="assets/style.css?v=13" rel="stylesheet"/>
+<link href="assets/style.css?v=15" rel="stylesheet"/>
 <style>
 
 /* BlueTrace V11 — unified muted-blue interface; all source figure files untouched. */
@@ -388,6 +388,20 @@ a {color:#41698E}
 }
 </style>
 <style id="instructor-audit-v13">.side nav[aria-label="Instructor report outline"]{display:flex;flex-direction:column;gap:3px}.side nav[aria-label="Instructor report outline"] .nav-link{min-height:38px;padding-top:8px;padding-bottom:8px;font-size:12px;line-height:1.25}.side .side-bottom{position:static;margin-top:20px}.v12-summary{scroll-margin-top:78px}#what-we-learned,#conclusion,#research-questions,#reproduce,#references,#task4-transitions{scroll-margin-top:92px}.v12-summary ol{padding-left:22px;line-height:1.9;color:#52677d}.v12-summary ol li{margin-bottom:8px}.v12-table caption{text-align:left;padding:8px 0;color:#667f92}.nav-link .num{font-variant-numeric:tabular-nums}@media(max-width:900px){.side nav[aria-label="Instructor report outline"] .nav-link{font-size:13px;min-height:41px}}
+</style><style id="bt-v17-responsive">
+/* V17 guaranteed standalone responsive fixes: prevent large comparison tables from sizing page width. */
+.figure-grid {min-width:0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.figure-grid > * {min-width:0}
+.v12-summary,.bt-audit-panel,.w1-section,.card,.figure-card {min-width:0;max-width:100%}
+.v12-scroll {display:block;box-sizing:border-box;width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border:1px solid #DDE6EC;border-radius:12px}
+.v12-scroll > table,.v12-scroll > .v12-table {width:100%;min-width:620px;border-collapse:collapse}
+.v12-scroll > table td,.v12-scroll > table th {padding:10px 12px;white-space:normal}
+pre,code {overflow-wrap:anywhere}
+@media(max-width:760px){.figure-grid{grid-template-columns:minmax(0,1fr)}.v12-summary,.bt-audit-panel{padding:15px}.container,.page-section,.content,.main{min-width:0}.figure-card{min-width:0;width:100%;box-sizing:border-box}}
+</style><style id="bt-v17-horizontal-guard">
+/* Prevent iPhone SE horizontal page scrolling; comparison tables themselves remain horizontally swipeable. */
+html,body{max-width:100%;overflow-x:clip}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
 </style></head>
 <body data-page="references" data-ui-version="11">
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -395,20 +409,20 @@ a {color:#41698E}
 <div class="app">
 <aside aria-hidden="false" aria-label="Report navigation" class="side" id="sidebar">
 <div class="sidebar-top">
-<a class="brand" href="index.html?v=13"><span aria-hidden="true" class="logo"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span><span><strong>BlueTrace</strong><small>AN OS RESOURCE STUDY</small></span></a>
+<a class="brand" href="index.html?v=15"><span aria-hidden="true" class="logo"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span><span><strong>BlueTrace</strong><small>AN OS RESOURCE STUDY</small></span></a>
 <button aria-label="Close navigation" class="menu-close" id="menuClose" type="button">×</button>
 </div>
 <div class="nav-caption">REPORT OUTLINE · 10 SECTIONS</div>
-<nav aria-label="Instructor report outline"><a class="nav-link" href="index.html?v=13#introduction"><span aria-hidden="true" class="nav-icon">⌂</span> Overview <span class="num">01</span></a>
-<a class="nav-link" href="index.html?v=13#research-questions"><span aria-hidden="true" class="nav-icon">?</span> Research questions <span class="num">02</span></a>
-<a class="nav-link" href="dataset.html?v=13#dataset"><span aria-hidden="true" class="nav-icon">▤</span> Dataset <span class="num">03</span></a>
-<a class="nav-link" href="methodology.html?v=13#methodology"><span aria-hidden="true" class="nav-icon">☷</span> Methodology <span class="num">04</span></a>
-<a class="nav-link" href="results.html?v=13#results"><span aria-hidden="true" class="nav-icon">▥</span> Results &amp; figures <span class="num">05</span></a>
-<a class="nav-link" href="discussion.html?v=13#discussion"><span aria-hidden="true" class="nav-icon">◇</span> Discussion <span class="num">06</span></a>
-<a class="nav-link" href="conclusion.html?v=13#what-we-learned"><span aria-hidden="true" class="nav-icon">✦</span> What we learned <span class="num">07</span></a>
-<a class="nav-link" href="conclusion.html?v=13#conclusion"><span aria-hidden="true" class="nav-icon">✧</span> Conclusion <span class="num">08</span></a>
-<a aria-current="page" class="nav-link active" href="references.html?v=13#reproduce"><span aria-hidden="true" class="nav-icon">↻</span> Reproduce <span class="num">09</span></a>
-<a aria-current="page" class="nav-link active" href="references.html?v=13#references"><span aria-hidden="true" class="nav-icon">↗</span> References <span class="num">10</span></a></nav>
+<nav aria-label="Instructor report outline"><a class="nav-link" href="index.html?v=15#introduction"><span aria-hidden="true" class="nav-icon">⌂</span> Overview <span class="num">01</span></a>
+<a class="nav-link" href="index.html?v=15#research-questions"><span aria-hidden="true" class="nav-icon">?</span> Research questions <span class="num">02</span></a>
+<a class="nav-link" href="dataset.html?v=15#dataset"><span aria-hidden="true" class="nav-icon">▤</span> Dataset <span class="num">03</span></a>
+<a class="nav-link" href="methodology.html?v=15#methodology"><span aria-hidden="true" class="nav-icon">☷</span> Methodology <span class="num">04</span></a>
+<a class="nav-link" href="results.html?v=15#results"><span aria-hidden="true" class="nav-icon">▥</span> Results &amp; figures <span class="num">05</span></a>
+<a class="nav-link" href="discussion.html?v=15#discussion"><span aria-hidden="true" class="nav-icon">◇</span> Discussion <span class="num">06</span></a>
+<a class="nav-link" href="conclusion.html?v=15#what-we-learned"><span aria-hidden="true" class="nav-icon">✦</span> What we learned <span class="num">07</span></a>
+<a class="nav-link" href="conclusion.html?v=15#conclusion"><span aria-hidden="true" class="nav-icon">✧</span> Conclusion <span class="num">08</span></a>
+<a aria-current="page" class="nav-link active" href="references.html?v=15#reproduce"><span aria-hidden="true" class="nav-icon">↻</span> Reproduce <span class="num">09</span></a>
+<a aria-current="page" class="nav-link active" href="references.html?v=15#references"><span aria-hidden="true" class="nav-icon">↗</span> References <span class="num">10</span></a></nav>
 <div class="side-bottom"><b>PROJECT STATUS</b><div class="tiny-status"><span class="dot"></span><span id="progress-label">Four analyses integrated · final review</span></div><p>Tasks 1–4, original figures, findings and reproducibility files are included. Final team review and presentation are still required.</p></div>
 </aside>
 <div class="main">
@@ -419,21 +433,25 @@ a {color:#41698E}
 <section class="v12-summary" id="reproduce"><h3>Code and reproducibility</h3>
 <p>This repository includes the validated processed CSV and member-specific analysis sources. Full raw-data acquisition is documented in Member A’s handoff; the original archive itself is not republished here.</p>
 <div class="v12-scroll"><table class="v12-table"><tr><th>Member / role</th><th>Source files in this repository</th></tr>
-<tr><td>A · preprocessing</td><td><a href="analysis/member_a/README_member_A.md">README</a> · <a href="analysis/member_a/scripts/preprocess_server_usage.py">parser</a> · <a href="analysis/member_a/scripts/validate_processed.py">validation</a> · <a href="analysis/member_a/reports/preprocessing_summary.json">quality report</a></td></tr>
-<tr><td>B · dataset exploration</td><td><a href="analysis/member_b/01_dataset_exploration.ipynb">Notebook</a> · <a href="analysis/member_b/schema.csv">schema.csv</a></td></tr>
-<tr><td>C · CPU analysis</td><td><a href="analysis/member_c/README_member_C.md">README</a> · <a href="analysis/member_c/scripts/cpu_analysis.py">Python</a> · <a href="analysis/member_c/outputs/member_C/cpu_selected_machines.csv">machine selection</a></td></tr>
-<tr><td>D · memory analysis</td><td><a href="analysis/member_d/README.md">README</a> · <a href="analysis/member_d/Task3_Memory_Analysis.xlsx">Workbook</a> · <a href="analysis/member_d/scripts/analyze_memory.py">Python</a></td></tr>
-<tr><td>E · imbalance</td><td><a href="analysis/member_e/Analysis.ipynb">Notebook</a> · <a href="analysis/member_e/fig6.png">Figure 6</a> · <a href="analysis/member_e/fig7.png">Figure 7</a></td></tr>
-<tr><td>F · website/presentation</td><td>Seven-page static report, responsive navigation, integrated images and chart captions, Google Slides–compatible deck</td></tr>
+<tr><td>A · 沈育廷 (1120416) — Data Preprocessing</td><td><a href="analysis/member_a/README_member_A.md">README</a> · <a href="analysis/member_a/scripts/preprocess_server_usage.py">parser</a> · <a href="analysis/member_a/scripts/validate_processed.py">validation</a> · <a href="analysis/member_a/reports/preprocessing_summary.json">quality report</a></td></tr>
+<tr><td>B · 黃筠喬 (1131223) — Dataset Exploration (Task 1)</td><td><a href="analysis/member_b/01_dataset_exploration.ipynb">Notebook</a> · <a href="analysis/member_b/schema.csv">schema.csv</a></td></tr>
+<tr><td>C · 趙婕宇 (1120302) — CPU Analysis (Task 2)</td><td><a href="analysis/member_c/README_member_C.md">README</a> · <a href="analysis/member_c/scripts/cpu_analysis.py">Python</a> · <a href="analysis/member_c/outputs/member_C/cpu_selected_machines.csv">machine selection</a></td></tr>
+<tr><td>D · 張芸淇 (1120304) — Memory Analysis (Task 3)</td><td><a href="analysis/member_d/README.md">README</a> · <a href="analysis/member_d/Task3_Memory_Analysis.xlsx">Workbook</a> · <a href="analysis/member_d/scripts/analyze_memory.py">Python</a></td></tr>
+<tr><td>E · 施昀圻 (1140456) — Resource Imbalance (Task 4)</td><td><a href="analysis/member_e/Analysis.ipynb">Notebook</a> · <a href="analysis/member_e/fig6.png">Figure 6</a> · <a href="analysis/member_e/fig7.png">Figure 7</a></td></tr>
+<tr><td>F · 唐翊熏 (1131629) — Website &amp; Report Integration</td><td>Seven-page static report, responsive navigation, integrated images and chart captions, Google Slides–compatible deck</td></tr>
 </table></div>
 <p>Run Member A preprocessing (using the official raw server_usage.csv), then run Member C/D notebooks or scripts on the same processed columns. Member E notebook assumes the processed CSV is at its documented relative path; adjust only paths if the folder layout differs.</p>
 <div class="v12-summary" id="reproduce-commands"><h3>Quick reproduction commands (from repository root)</h3><pre class="code">python -m pip install -r requirements.txt
-python analysis/member_e/compute_transitions.py --input data/cleaned_server_usage.csv --output analysis/member_e/transition_counts_300s.csv
-python analysis/member_d/scripts/analyze_memory.py --input data/cleaned_server_usage.csv --output analysis/member_d/analysis_data.json</pre>
-<p>To rerun Member C's unmodified script, copy <code>data/cleaned_server_usage.csv</code> to <code>analysis/member_c/data/processed/cleaned_server_usage.csv</code>, then execute <code>python analysis/member_c/scripts/cpu_analysis.py</code>. Member E’s original notebook has a local input path; update it to the shared CSV before running. Member A’s raw-trace preprocessing requires the separately obtained official source files as described in its README. Results are observational; the project does not distribute the original Alibaba archives.</p>
-<p><a href="https://github.com/cindy-eng35/cindy.github.io" rel="noopener" target="_blank">Public code repository ↗</a> · <a href="https://cindy-eng35.github.io/" rel="noopener" target="_blank">Public report ↗</a></p></div></section><div class="w1-section" id="task1-files"><span class="kicker">TASK 1 / REPRODUCIBLE MATERIALS</span><h3>Dataset exploration files</h3>
+python -B analysis/member_c/scripts/cpu_analysis.py
+python -B analysis/member_d/scripts/analyze_memory.py --input data/cleaned_server_usage.csv --output analysis/member_d/analysis_data.json
+python -B analysis/member_e/compute_transitions.py --input data/cleaned_server_usage.csv --output analysis/member_e/transition_counts_300s.csv</pre>
+<p>Member C now reads <code>data/cleaned_server_usage.csv</code> directly; run <code>python -B analysis/member_c/scripts/cpu_analysis.py</code> at the repository root.</p>
+<p><a href="https://github.com/cindy-eng35/cindy.github.io" rel="noopener" target="_blank">Public code repository ↗</a> · <a href="https://cindy-eng35.github.io/" rel="noopener" target="_blank">Public report ↗</a></p></div><section class="v12-summary bt-audit-panel" id="figure3-reproduce"><span class="kicker">FIGURE 3 · REPRODUCIBILITY NOTE</span>
+<h3>Machine-level distribution source</h3>
+<p>Figure 3 is generated from all 1,310 per-machine mean CPU utilization values in Member C's <code>cpu_machine_summary.csv</code>, not from the three selected machines shown in Figure 2. The recorded values are retained in the repository for direct inspection. Both histogram and boxplot represent the same 1,310 machine means.</p>
+<p><a download="" href="analysis/member_c/outputs/member_C/cpu_machine_summary.csv">Download 1,310-machine summary CSV ↓</a> · <a href="analysis/member_f/README.md">Figure 3 integration notes ↗</a></p></section></section><div class="w1-section" id="task1-files"><span class="kicker">TASK 1 / REPRODUCIBLE MATERIALS</span><h3>Dataset exploration files</h3>
 <p>W1 evidence includes the original notebook and screenshots, the 187,963-row normalized CSV and a validator that preserves incomplete rows. CPU–memory comparisons filter missing pairs as needed. Source schema and collection information remain linked from Alibaba.</p>
-<div class="w1-links"><a download="" href="analysis/01_dataset_exploration.ipynb">Exploration notebook ↓</a><a download="" href="analysis/prepare_server_usage.py">Data validation script ↓</a><a download="" href="data/cleaned_server_usage.csv">Retained cleaned CSV (187,963 rows) ↓</a><a href="dataset.html?v=13#w1-evidence">Screenshots in the report →</a></div>
+<div class="w1-links"><a download="" href="analysis/01_dataset_exploration.ipynb">Exploration notebook ↓</a><a download="" href="analysis/prepare_server_usage.py">Data validation script ↓</a><a download="" href="data/cleaned_server_usage.csv">Retained cleaned CSV (187,963 rows) ↓</a><a href="dataset.html?v=15#w1-evidence">Screenshots in the report →</a></div>
 <p class="w1-caption">Reproducibility distinction: the notebook originally reads the official headerless <code>server_usage.csv</code> and <code>schema.csv</code>; the local preparation script expects the separately supplied normalized column names. It does not recreate the official raw download itself.</p></div><div class="w1-section" id="handover-files"><span class="kicker">TASK 3 + TASK 4 / VERIFIED ORIGINAL FILES</span><h3>Submitted teammate work and reproducibility</h3>
 <p class="report-prose"><b>Member D / Task 3:</b> original workbook with Excel-native charts, full analysis JSON, Python analyzer, workbook builder, pinned Python requirements and source README are present. The 17 MB legacy <code>server_usage.csv</code> from Member D is not duplicated in this website package; the standardized project-wide <code>data/cleaned_server_usage.csv</code> is already supplied.</p>
 <div class="w1-links"><a download="" href="analysis/member_d/Task3_Memory_Analysis.xlsx">Member D original Excel ↓</a><a download="" href="analysis/member_d/analysis_data.json">Member D analysis JSON ↓</a><a download="" href="analysis/member_d/scripts/analyze_memory.py">Member D Python script ↓</a><a download="" href="analysis/member_d/scripts/build_workbook.mjs">Member D workbook builder ↓</a><a download="" href="analysis/member_d/requirements.txt">Member D Python requirements ↓</a><a download="" href="analysis/member_d/README.md">Member D handover README ↓</a></div>
@@ -446,13 +464,12 @@ python analysis/member_d/scripts/analyze_memory.py --input data/cleaned_server_u
 python analysis/member_d/scripts/analyze_memory.py --input data/cleaned_server_usage.csv --output analysis/member_d/analysis_data.json</pre>
 <p style="margin-top:9px"><b>3.</b> The original D Excel workbook and E notebook/PDF-free PNGs are linked below. E's notebook needs its CSV input path adjusted in a working copy. The original E figures are not regenerated by this website.</p>
 <p style="margin-top:9px"><b>4.</b> The general <code>analysis/analyze.py</code> is an exploratory script intended for headerless raw inputs. Do not run it on the normalized CSV or over D/E’s finalized figure assets without reviewing column mappings and outputs.</p></article></div>
-<div class="card" style="margin-top:17px"><span class="kicker">INDIVIDUAL CONTRIBUTION STATEMENT</span><h3>Who is responsible for what?</h3><p style="margin-bottom:16px">Replace A–F with member names and confirm each description before final submission; the instructor requires contribution statements for everyone.</p><div class="roles"><div class="role"><b>Member A</b>Source retrieval, data cleaning and preprocessing</div><div class="role"><b>Member B</b>Dataset schema, profiling and quality report</div><div class="role"><b>Member C</b>CPU utilization analysis and interpretation</div><div class="role"><b>Member D</b>Memory utilization and correlation analysis</div><div class="role"><b>Member E</b>Imbalance analysis and scheduling discussion</div><div class="role"><b>Member F</b>Website development, report integration and publishing</div></div></div>
-<div class="card" style="margin-top:17px"><span class="kicker">DELIVERABLE CHECKLIST</span><h3>Requirements before final submission</h3><ul class="list"><li>Public website URL that contains the complete technical report</li><li>Public code repository URL with README, dependencies and reproducible scripts</li><li>At least two testable research questions and three meaningful analyses</li><li>At least five real figures/tables, each with title, units and interpretive caption</li><li>Evidence-based OS explanation, uncertainty and limitations</li><li>8–10 minute group presentation and individual contribution statements</li></ul><p class="table-note">All four tasks have source artifacts and analyses. Final submission still requires a team rehearsal, an end-to-end reproduction check, and confirmation of each contributor’s name.</p></div>
-
+<div class="card" id="contributions" style="margin-top:17px"><span class="kicker">INDIVIDUAL CONTRIBUTION STATEMENT</span><h3>Group 8 — Who is responsible for what?</h3><p style="margin-bottom:16px">Topic 2 · Six members. The responsibilities below reflect the submitted A–E analysis handoffs and Member F’s website integration; the group should confirm these descriptions before submitting.</p><div class="roles"><div class="role"><b>Member A · 沈育廷 (1120416)</b>Source retrieval, data cleaning, standardized CSV preparation, validation and reproducible preprocessing scripts.</div><div class="role"><b>Member B · 黃筠喬 (1131223)</b>Schema and field definitions, dataset profiling, missing-value and data-quality reports, and representative records.</div><div class="role"><b>Member C · 趙婕宇 (1120302)</b>CPU utilization distribution, time-series patterns, machine-level comparisons and technical interpretation.</div><div class="role"><b>Member D · 張芸淇 (1120304)</b>Memory utilization distribution, CPU–memory correlation, scatter plots and analytical interpretation.</div><div class="role"><b>Member E · 施昀圻 (1140456)</b>CPU utilization categories, resource-imbalance heatmaps and scheduling or allocation implications.</div><div class="role"><b>Member F · 唐翊熏 (1131629)</b>Responsive website development, figure and report integration, GitHub Pages preparation, presentation consolidation and supplementary 300-second category-transition analysis.</div></div></div>
+<div class="card" style="margin-top:17px"><span class="kicker">DELIVERABLE CHECKLIST</span><h3>Requirements before final submission</h3><ul class="list"><li>Public website URL that contains the complete technical report</li><li>Public code repository URL with README, dependencies and reproducible scripts</li><li>At least two testable research questions and three meaningful analyses</li><li>At least five real figures/tables, each with title, units and interpretive caption</li><li>Evidence-based OS explanation, uncertainty and limitations</li><li>8–10 minute group presentation and individual contribution statements</li></ul><p class="table-note">All four tasks have source artifacts and analyses. Final submission still requires a team rehearsal, an end-to-end reproduction check, and a final check of each person’s contribution.</p></div>
 </section>
-<nav aria-label="Report page navigation" class="page-nav"><a href="conclusion.html?v=13">← Previous: Conclusion</a><span style="flex:1"></span><a href="index.html?v=13">Back to Introduction ↗</a></nav>
+<nav aria-label="Report page navigation" class="page-nav"><a href="conclusion.html?v=15">← Previous: Conclusion</a><span style="flex:1"></span><a href="index.html?v=15">Back to Introduction ↗</a></nav>
 </main>
-<footer class="page-footer"><span><span class="little-flower"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span> BlueTrace · Operating Systems Final Project</span><span>Designed for clarity · Validated with evidence, not assumptions. <span class="build-tag">v13</span></span></footer>
+<footer class="page-footer"><span><span class="little-flower"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span> BlueTrace · Operating Systems Final Project</span><span>Designed for clarity · Validated with evidence, not assumptions. <span class="build-tag">v15</span></span></footer>
 </div></div>
 <!-- Inline navigation fallback: hamburger menu still works if the assets folder is unavailable. -->
 <script>
@@ -503,7 +520,7 @@ python analysis/member_d/scripts/analyze_memory.py --input data/cleaned_server_u
 })();
 </script>
 <!-- Real data metadata is optional until analysis is completed. -->
-<script src="assets/results/results.js?v=13"></script>
+<script src="assets/results/results.js?v=15"></script>
 <script>
 (() => {
 'use strict';

@@ -325,7 +325,7 @@ a {color:#446F98}
 @media(max-width:800px){.v12-report-outline{grid-template-columns:repeat(2,minmax(0,1fr))}.v12-two-col{grid-template-columns:1fr}}
 @media(max-width:480px){.v12-report-outline{grid-template-columns:repeat(2,minmax(0,1fr))}.v12-summary{padding:15px}.v12-report-outline a{padding:10px;font-size:10px}}
 </style>
-<link href="assets/style.css?v=13" rel="stylesheet"/>
+<link href="assets/style.css?v=15" rel="stylesheet"/>
 <style>
 
 /* BlueTrace V11 — unified muted-blue interface; all source figure files untouched. */
@@ -388,6 +388,20 @@ a {color:#41698E}
 }
 </style>
 <style id="instructor-audit-v13">.side nav[aria-label="Instructor report outline"]{display:flex;flex-direction:column;gap:3px}.side nav[aria-label="Instructor report outline"] .nav-link{min-height:38px;padding-top:8px;padding-bottom:8px;font-size:12px;line-height:1.25}.side .side-bottom{position:static;margin-top:20px}.v12-summary{scroll-margin-top:78px}#what-we-learned,#conclusion,#research-questions,#reproduce,#references,#task4-transitions{scroll-margin-top:92px}.v12-summary ol{padding-left:22px;line-height:1.9;color:#52677d}.v12-summary ol li{margin-bottom:8px}.v12-table caption{text-align:left;padding:8px 0;color:#667f92}.nav-link .num{font-variant-numeric:tabular-nums}@media(max-width:900px){.side nav[aria-label="Instructor report outline"] .nav-link{font-size:13px;min-height:41px}}
+</style><style id="bt-v17-responsive">
+/* V17 guaranteed standalone responsive fixes: prevent large comparison tables from sizing page width. */
+.figure-grid {min-width:0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.figure-grid > * {min-width:0}
+.v12-summary,.bt-audit-panel,.w1-section,.card,.figure-card {min-width:0;max-width:100%}
+.v12-scroll {display:block;box-sizing:border-box;width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border:1px solid #DDE6EC;border-radius:12px}
+.v12-scroll > table,.v12-scroll > .v12-table {width:100%;min-width:620px;border-collapse:collapse}
+.v12-scroll > table td,.v12-scroll > table th {padding:10px 12px;white-space:normal}
+pre,code {overflow-wrap:anywhere}
+@media(max-width:760px){.figure-grid{grid-template-columns:minmax(0,1fr)}.v12-summary,.bt-audit-panel{padding:15px}.container,.page-section,.content,.main{min-width:0}.figure-card{min-width:0;width:100%;box-sizing:border-box}}
+</style><style id="bt-v17-horizontal-guard">
+/* Prevent iPhone SE horizontal page scrolling; comparison tables themselves remain horizontally swipeable. */
+html,body{max-width:100%;overflow-x:clip}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
 </style></head>
 <body data-page="conclusion" data-ui-version="11">
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -395,20 +409,20 @@ a {color:#41698E}
 <div class="app">
 <aside aria-hidden="false" aria-label="Report navigation" class="side" id="sidebar">
 <div class="sidebar-top">
-<a class="brand" href="index.html?v=13"><span aria-hidden="true" class="logo"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span><span><strong>BlueTrace</strong><small>AN OS RESOURCE STUDY</small></span></a>
+<a class="brand" href="index.html?v=15"><span aria-hidden="true" class="logo"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span><span><strong>BlueTrace</strong><small>AN OS RESOURCE STUDY</small></span></a>
 <button aria-label="Close navigation" class="menu-close" id="menuClose" type="button">×</button>
 </div>
 <div class="nav-caption">REPORT OUTLINE · 10 SECTIONS</div>
-<nav aria-label="Instructor report outline"><a class="nav-link" href="index.html?v=13#introduction"><span aria-hidden="true" class="nav-icon">⌂</span> Overview <span class="num">01</span></a>
-<a class="nav-link" href="index.html?v=13#research-questions"><span aria-hidden="true" class="nav-icon">?</span> Research questions <span class="num">02</span></a>
-<a class="nav-link" href="dataset.html?v=13#dataset"><span aria-hidden="true" class="nav-icon">▤</span> Dataset <span class="num">03</span></a>
-<a class="nav-link" href="methodology.html?v=13#methodology"><span aria-hidden="true" class="nav-icon">☷</span> Methodology <span class="num">04</span></a>
-<a class="nav-link" href="results.html?v=13#results"><span aria-hidden="true" class="nav-icon">▥</span> Results &amp; figures <span class="num">05</span></a>
-<a class="nav-link" href="discussion.html?v=13#discussion"><span aria-hidden="true" class="nav-icon">◇</span> Discussion <span class="num">06</span></a>
-<a aria-current="page" class="nav-link active" href="conclusion.html?v=13#what-we-learned"><span aria-hidden="true" class="nav-icon">✦</span> What we learned <span class="num">07</span></a>
-<a aria-current="page" class="nav-link active" href="conclusion.html?v=13#conclusion"><span aria-hidden="true" class="nav-icon">✧</span> Conclusion <span class="num">08</span></a>
-<a class="nav-link" href="references.html?v=13#reproduce"><span aria-hidden="true" class="nav-icon">↻</span> Reproduce <span class="num">09</span></a>
-<a class="nav-link" href="references.html?v=13#references"><span aria-hidden="true" class="nav-icon">↗</span> References <span class="num">10</span></a></nav>
+<nav aria-label="Instructor report outline"><a class="nav-link" href="index.html?v=15#introduction"><span aria-hidden="true" class="nav-icon">⌂</span> Overview <span class="num">01</span></a>
+<a class="nav-link" href="index.html?v=15#research-questions"><span aria-hidden="true" class="nav-icon">?</span> Research questions <span class="num">02</span></a>
+<a class="nav-link" href="dataset.html?v=15#dataset"><span aria-hidden="true" class="nav-icon">▤</span> Dataset <span class="num">03</span></a>
+<a class="nav-link" href="methodology.html?v=15#methodology"><span aria-hidden="true" class="nav-icon">☷</span> Methodology <span class="num">04</span></a>
+<a class="nav-link" href="results.html?v=15#results"><span aria-hidden="true" class="nav-icon">▥</span> Results &amp; figures <span class="num">05</span></a>
+<a class="nav-link" href="discussion.html?v=15#discussion"><span aria-hidden="true" class="nav-icon">◇</span> Discussion <span class="num">06</span></a>
+<a aria-current="page" class="nav-link active" href="conclusion.html?v=15#what-we-learned"><span aria-hidden="true" class="nav-icon">✦</span> What we learned <span class="num">07</span></a>
+<a aria-current="page" class="nav-link active" href="conclusion.html?v=15#conclusion"><span aria-hidden="true" class="nav-icon">✧</span> Conclusion <span class="num">08</span></a>
+<a class="nav-link" href="references.html?v=15#reproduce"><span aria-hidden="true" class="nav-icon">↻</span> Reproduce <span class="num">09</span></a>
+<a class="nav-link" href="references.html?v=15#references"><span aria-hidden="true" class="nav-icon">↗</span> References <span class="num">10</span></a></nav>
 <div class="side-bottom"><b>PROJECT STATUS</b><div class="tiny-status"><span class="dot"></span><span id="progress-label">Four analyses integrated · final review</span></div><p>Tasks 1–4, original figures, findings and reproducibility files are included. Final team review and presentation are still required.</p></div>
 </aside>
 <div class="main">
@@ -423,12 +437,18 @@ a {color:#41698E}
 <li><strong>Do not equate utilization with performance.</strong> The trace lacks application latency, page-fault metrics, task placement and user-perceived response times.</li></ol></section>
 <section class="v12-summary" id="conclusion"><span class="kicker">08 / CONCLUSION</span><h3>Main findings and technical conclusions</h3>
 <p>The Alibaba Cluster Trace 2017 <code>server_usage.csv</code> subset contains <strong>187,963</strong> observations across <strong>1,310</strong> machines during an 11.92-hour observation window. CPU utilization averages <strong>26.47%</strong> and memory utilization <strong>48.95%</strong>. Across <strong>187,962</strong> complete CPU–memory pairs, Pearson <em>r</em> is <strong>0.7782</strong>; the association is positive but does not imply causality.</p>
-<p>Figures 1–3 show CPU distribution, time patterns and selected-machine differences. Figures 4–5 show memory utilization and CPU–memory coupling. Figures 6–7 and Table 4 describe variation in CPU demand across machines, hours and consecutive observations. The results motivate resource-allocation investigation, but <strong>cannot prove scheduler inefficiency or application slowdown</strong> without task-placement, latency and other performance evidence.</p>
+<p>Figures 1–3 show CPU distribution, time patterns and the distribution of all 1,310 machine means. Figures 4–5 show memory utilization and CPU–memory coupling. Figures 6–7 and Table 4 describe variation in CPU demand across machines, hours and consecutive observations. The results motivate resource-allocation investigation, but <strong>cannot prove scheduler inefficiency or application slowdown</strong> without task-placement, latency and other performance evidence.</p>
 <p><strong>Research limitation:</strong> this is a historical, partly sampled machine-level trace; within-machine reporting gaps and the final incomplete hourly interval limit temporal interpretations. Team E thresholds are descriptive, not operational warning standards.</p>
-<p>See <a href="references.html?v=13#reproduce">Reproducibility</a> for the original source and executable analysis materials.</p></section></section>
-<nav aria-label="Report page navigation" class="page-nav"><a href="discussion.html?v=13">← Previous: Discussion</a><span style="flex:1"></span><a href="references.html?v=13">Next: References &amp; Code →</a></nav>
+<p>See <a href="references.html?v=15#reproduce">Reproducibility</a> for the original source and executable analysis materials.</p></section><section class="v12-summary bt-audit-panel" id="website-takeaway">
+<span class="kicker">GROUP 8 · FINAL REPORT INTEGRATION / MEMBER F</span>
+<h3>Website and reproducibility takeaway</h3>
+<p>The BlueTrace website integrates the dataset profile, CPU and memory analyses, resource-imbalance results, OS interpretations, and links to source scripts in a single navigable research report. The separate desktop and mobile layouts make the same evidence accessible without altering the underlying figures. All seven required report areas are covered, with ten reading-section links for quick navigation.</p>
+<p><strong>Final takeaway:</strong> a clear, reproducible presentation makes observed resource patterns easier to inspect and discuss, but does not turn utilization measurements into proof of scheduling quality or service performance. Before formal submission the group still needs to check the public deployment and rehearse the 8–10-minute presentation.</p>
+<p class="figure-caption">Website and integration: Member F · 唐翊熏 (1131629). The quantitative conclusions above are produced from the group’s A–E analyses and the separately documented CPU-tier transition comparison.</p>
+</section></section>
+<nav aria-label="Report page navigation" class="page-nav"><a href="discussion.html?v=15">← Previous: Discussion</a><span style="flex:1"></span><a href="references.html?v=15">Next: References &amp; Code →</a></nav>
 </main>
-<footer class="page-footer"><span><span class="little-flower"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span> BlueTrace · Operating Systems Final Project</span><span>Designed for clarity · Validated with evidence, not assumptions. <span class="build-tag">v13</span></span></footer>
+<footer class="page-footer"><span><span class="little-flower"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span> BlueTrace · Operating Systems Final Project</span><span>Designed for clarity · Validated with evidence, not assumptions. <span class="build-tag">v15</span></span></footer>
 </div></div>
 <!-- Inline navigation fallback: hamburger menu still works if the assets folder is unavailable. -->
 <script>
@@ -479,7 +499,7 @@ a {color:#41698E}
 })();
 </script>
 <!-- Real data metadata is optional until analysis is completed. -->
-<script src="assets/results/results.js?v=13"></script>
+<script src="assets/results/results.js?v=15"></script>
 <script>
 (() => {
 'use strict';

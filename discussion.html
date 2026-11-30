@@ -325,7 +325,7 @@ a {color:#446F98}
 @media(max-width:800px){.v12-report-outline{grid-template-columns:repeat(2,minmax(0,1fr))}.v12-two-col{grid-template-columns:1fr}}
 @media(max-width:480px){.v12-report-outline{grid-template-columns:repeat(2,minmax(0,1fr))}.v12-summary{padding:15px}.v12-report-outline a{padding:10px;font-size:10px}}
 </style>
-<link href="assets/style.css?v=13" rel="stylesheet"/>
+<link href="assets/style.css?v=15" rel="stylesheet"/>
 <style>
 
 /* BlueTrace V11 — unified muted-blue interface; all source figure files untouched. */
@@ -388,6 +388,20 @@ a {color:#41698E}
 }
 </style>
 <style id="instructor-audit-v13">.side nav[aria-label="Instructor report outline"]{display:flex;flex-direction:column;gap:3px}.side nav[aria-label="Instructor report outline"] .nav-link{min-height:38px;padding-top:8px;padding-bottom:8px;font-size:12px;line-height:1.25}.side .side-bottom{position:static;margin-top:20px}.v12-summary{scroll-margin-top:78px}#what-we-learned,#conclusion,#research-questions,#reproduce,#references,#task4-transitions{scroll-margin-top:92px}.v12-summary ol{padding-left:22px;line-height:1.9;color:#52677d}.v12-summary ol li{margin-bottom:8px}.v12-table caption{text-align:left;padding:8px 0;color:#667f92}.nav-link .num{font-variant-numeric:tabular-nums}@media(max-width:900px){.side nav[aria-label="Instructor report outline"] .nav-link{font-size:13px;min-height:41px}}
+</style><style id="bt-v17-responsive">
+/* V17 guaranteed standalone responsive fixes: prevent large comparison tables from sizing page width. */
+.figure-grid {min-width:0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.figure-grid > * {min-width:0}
+.v12-summary,.bt-audit-panel,.w1-section,.card,.figure-card {min-width:0;max-width:100%}
+.v12-scroll {display:block;box-sizing:border-box;width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border:1px solid #DDE6EC;border-radius:12px}
+.v12-scroll > table,.v12-scroll > .v12-table {width:100%;min-width:620px;border-collapse:collapse}
+.v12-scroll > table td,.v12-scroll > table th {padding:10px 12px;white-space:normal}
+pre,code {overflow-wrap:anywhere}
+@media(max-width:760px){.figure-grid{grid-template-columns:minmax(0,1fr)}.v12-summary,.bt-audit-panel{padding:15px}.container,.page-section,.content,.main{min-width:0}.figure-card{min-width:0;width:100%;box-sizing:border-box}}
+</style><style id="bt-v17-horizontal-guard">
+/* Prevent iPhone SE horizontal page scrolling; comparison tables themselves remain horizontally swipeable. */
+html,body{max-width:100%;overflow-x:clip}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
 </style></head>
 <body data-page="discussion" data-ui-version="11">
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -395,40 +409,49 @@ a {color:#41698E}
 <div class="app">
 <aside aria-hidden="false" aria-label="Report navigation" class="side" id="sidebar">
 <div class="sidebar-top">
-<a class="brand" href="index.html?v=13"><span aria-hidden="true" class="logo"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span><span><strong>BlueTrace</strong><small>AN OS RESOURCE STUDY</small></span></a>
+<a class="brand" href="index.html?v=15"><span aria-hidden="true" class="logo"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span><span><strong>BlueTrace</strong><small>AN OS RESOURCE STUDY</small></span></a>
 <button aria-label="Close navigation" class="menu-close" id="menuClose" type="button">×</button>
 </div>
 <div class="nav-caption">REPORT OUTLINE · 10 SECTIONS</div>
-<nav aria-label="Instructor report outline"><a class="nav-link" href="index.html?v=13#introduction"><span aria-hidden="true" class="nav-icon">⌂</span> Overview <span class="num">01</span></a>
-<a class="nav-link" href="index.html?v=13#research-questions"><span aria-hidden="true" class="nav-icon">?</span> Research questions <span class="num">02</span></a>
-<a class="nav-link" href="dataset.html?v=13#dataset"><span aria-hidden="true" class="nav-icon">▤</span> Dataset <span class="num">03</span></a>
-<a class="nav-link" href="methodology.html?v=13#methodology"><span aria-hidden="true" class="nav-icon">☷</span> Methodology <span class="num">04</span></a>
-<a class="nav-link" href="results.html?v=13#results"><span aria-hidden="true" class="nav-icon">▥</span> Results &amp; figures <span class="num">05</span></a>
-<a aria-current="page" class="nav-link active" href="discussion.html?v=13#discussion"><span aria-hidden="true" class="nav-icon">◇</span> Discussion <span class="num">06</span></a>
-<a class="nav-link" href="conclusion.html?v=13#what-we-learned"><span aria-hidden="true" class="nav-icon">✦</span> What we learned <span class="num">07</span></a>
-<a class="nav-link" href="conclusion.html?v=13#conclusion"><span aria-hidden="true" class="nav-icon">✧</span> Conclusion <span class="num">08</span></a>
-<a class="nav-link" href="references.html?v=13#reproduce"><span aria-hidden="true" class="nav-icon">↻</span> Reproduce <span class="num">09</span></a>
-<a class="nav-link" href="references.html?v=13#references"><span aria-hidden="true" class="nav-icon">↗</span> References <span class="num">10</span></a></nav>
+<nav aria-label="Instructor report outline"><a class="nav-link" href="index.html?v=15#introduction"><span aria-hidden="true" class="nav-icon">⌂</span> Overview <span class="num">01</span></a>
+<a class="nav-link" href="index.html?v=15#research-questions"><span aria-hidden="true" class="nav-icon">?</span> Research questions <span class="num">02</span></a>
+<a class="nav-link" href="dataset.html?v=15#dataset"><span aria-hidden="true" class="nav-icon">▤</span> Dataset <span class="num">03</span></a>
+<a class="nav-link" href="methodology.html?v=15#methodology"><span aria-hidden="true" class="nav-icon">☷</span> Methodology <span class="num">04</span></a>
+<a class="nav-link" href="results.html?v=15#results"><span aria-hidden="true" class="nav-icon">▥</span> Results &amp; figures <span class="num">05</span></a>
+<a aria-current="page" class="nav-link active" href="discussion.html?v=15#discussion"><span aria-hidden="true" class="nav-icon">◇</span> Discussion <span class="num">06</span></a>
+<a class="nav-link" href="conclusion.html?v=15#what-we-learned"><span aria-hidden="true" class="nav-icon">✦</span> What we learned <span class="num">07</span></a>
+<a class="nav-link" href="conclusion.html?v=15#conclusion"><span aria-hidden="true" class="nav-icon">✧</span> Conclusion <span class="num">08</span></a>
+<a class="nav-link" href="references.html?v=15#reproduce"><span aria-hidden="true" class="nav-icon">↻</span> Reproduce <span class="num">09</span></a>
+<a class="nav-link" href="references.html?v=15#references"><span aria-hidden="true" class="nav-icon">↗</span> References <span class="num">10</span></a></nav>
 <div class="side-bottom"><b>PROJECT STATUS</b><div class="tiny-status"><span class="dot"></span><span id="progress-label">Four analyses integrated · final review</span></div><p>Tasks 1–4, original figures, findings and reproducibility files are included. Final team review and presentation are still required.</p></div>
 </aside>
 <div class="main">
 <header class="bar"><div class="bar-lead" style="display:flex;align-items:center;gap:11px;min-width:0"><button aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation menu" class="mobile-toggle" id="menuBtn" type="button"><span aria-hidden="true">☰</span></button><div class="breadcrumbs">OPERATING SYSTEMS  /  <strong>DISCUSSION</strong></div></div><div class="bar-right"><span class="pill"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg> Academic project</span><a class="external" href="https://github.com/alibaba/clusterdata/tree/master/cluster-trace-v2017" rel="noopener noreferrer" target="_blank">Official dataset ↗</a></div></header>
 <main class="container" id="main-content" tabindex="-1">
 <section class="page-section" id="discussion">
-<div class="headline"><div><span class="overline">05 / DISCUSSION</span><h2>From charts to OS concepts.</h2><p>Technical interpretation to be supported by actual observations, not chart appearance alone.</p></div><span class="pill">OS interpretation</span></div>
+<div class="headline"><div><span class="overline">05 / DISCUSSION</span><h2>From charts to OS concepts.</h2><p>Observed CPU, memory and utilization-category patterns connected carefully to OS theory and limitations.</p></div><span class="pill">OS interpretation</span></div>
 <div class="discussion"><article class="card"><span class="kicker">SCHEDULING &amp; ALLOCATION</span><h3>How does imbalance matter?</h3><p>If some machines remain highly utilized while others are idle, resource allocation or cluster job placement may be worth examining. However, utilization traces alone cannot establish that a scheduling algorithm is inefficient.</p></article><article class="card"><span class="kicker">CPU &amp; MEMORY DEMAND</span><h3>Are resource needs coupled?</h3><p>CPU-heavy activity is not necessarily memory-heavy. Analyze paired observations to identify demand mismatches, while avoiding causal claims from correlation alone.</p></article><article class="card"><span class="kicker">MACHINE VS. CLUSTER</span><h3>What can we really observe?</h3><p>Machine-level measurements summarize usage of workloads and the OS. They do not directly reveal internal kernel scheduling decisions or end-user latency.</p></article><article class="card"><span class="kicker">LIMITATIONS &amp; UNCERTAINTY</span><h3>What can we not conclude?</h3><p>Trace coverage is limited; sampled observations and chosen thresholds affect comparisons. High utilization does not, by itself, prove degraded application performance. Document missingness and observation windows.</p></article></div>
-<div class="card" style="margin-top:16px"><span class="kicker">EVIDENCE TO INSERT AFTER WEEK 3</span><h3>Findings backed by numbers</h3><div id="discussion-findings"><p class="report-prose"><b>Member D · Figures 4–5:</b> Memory use averages 48.95% (n=187,963), and measured CPU and memory utilization show positive association across 187,962 complete pairs (Pearson r = 0.7782; Spearman ρ = 0.7844). The highest-count memory bin is 50–60%. These results describe co-occurring use, not what causes it.</p>
+<div class="card" style="margin-top:16px"><span class="kicker">RESEARCH EVIDENCE · FINAL RESULTS</span><h3>Findings backed by numbers</h3><div id="discussion-findings"><p class="report-prose"><b>Member D · Figures 4–5:</b> Memory use averages 48.95% (n=187,963), and measured CPU and memory utilization show positive association across 187,962 complete pairs (Pearson r = 0.7782; Spearman ρ = 0.7844). The highest-count memory bin is 50–60%. These results describe co-occurring use, not what causes it.</p>
 <p class="report-prose"><b>Different levels of aggregation:</b> The scatter shows 5,000 time observations for display, while the per-machine means include 1,310 machines (Pearson r = 0.8608). Pooled correlation and machine-level correlation address different comparisons and should not be treated as identical.</p>
 <p class="report-prose"><b>Member E · Figures 6–7:</b> The heatmap shows differences in observed CPU use among machines at comparable hours. Under E's preliminary &lt;20% / 20–&lt;40% / ≥40% CPU categories, the high-category proportion decreases later. The last hourly interval is incomplete. The heatmap's y-axis represents sorted machine rows, <em>not</em> original machine IDs.</p>
 <p class="report-prose"><b>OS interpretation and limits:</b> The traces motivate questions about placement and load balancing, but contain neither scheduling decisions nor application-level latency. The data alone cannot show wasted capacity, faulty scheduling policy or user-visible slowness. The 30/70 cutoff in D's mismatch analysis is a separate hypothesis from E's 20/40 category boundaries.</p></div></div>
 <section class="v12-summary"><h3>Evidence-based interpretation</h3>
-<ul><li><b>CPU:</b> Mean 26.47% (valid observations), with machine means from 0.68% to 47.27% among the selected examples. Machine 478 stayed almost idle; 909 and 811 varied more through time.</li>
+<ul><li><b>CPU:</b> Mean 26.47% (valid observations), with all 1,310 machine means spanning 0.68%–47.27%. Machine 478 stayed almost idle; 909 and 811 varied more through time.</li>
 <li><b>Memory:</b> Mean 48.95%, with 63,901 observations in the 50–&lt;60% bin. The full-sample CPU–memory Pearson correlation is 0.7782; it does not imply causation.</li>
 <li><b>Imbalance:</b> Member E’s hourly heatmap and category shares show different load levels across machines and times. These observations motivate further scheduling investigation but do <b>not</b> establish a scheduler defect.</li>
-<li><b>Measurement limits:</b> Neither response times, service-level performance, job placements nor scheduling decisions are present in server_usage.csv; partial last-hour coverage and potential timestamp gaps limit temporal inference.</li></ul></section><section class="v12-summary" id="transition-discussion"><h3>Within-machine transitions are not scheduler transitions</h3><p>Among 185,982 valid pairs of observations spaced exactly 300 seconds apart, 34,165 (18.37%) moved between Team E’s low, medium and high CPU-usage categories. This demonstrates changes in measured CPU demand. It does <strong>not</strong> reveal why demand changed, whether a job migrated, or whether the cluster scheduler behaved well or poorly. Consecutive same-machine observations and the hourly-mean heatmap answer different questions.</p></section></section>
-<nav aria-label="Report page navigation" class="page-nav"><a href="results.html?v=13">← Previous: Results</a><span style="flex:1"></span><a href="conclusion.html?v=13">Next: Conclusion →</a></nav>
+<li><b>Measurement limits:</b> Neither response times, service-level performance, job placements nor scheduling decisions are present in server_usage.csv; partial last-hour coverage and potential timestamp gaps limit temporal inference.</li></ul></section><section class="v12-summary bt-audit-panel" id="os-implications">
+<span class="kicker">OS IMPLICATIONS · TASKS 2–4</span>
+<h3>Operating-system implications and boundaries</h3>
+<div class="v12-scroll"><table class="v12-table"><thead><tr><th>Observed finding</th><th>OS connection</th><th>What it does not prove</th></tr></thead><tbody>
+<tr><td>Machine-level average CPU use varies across 1,310 servers.</td><td>CPU load monitoring and capacity-planning investigations.</td><td>Exact task placement, per-process scheduling, or scheduler inefficiency.</td></tr>
+<tr><td>CPU and memory are positively associated (Pearson r = 0.7782); 614 low-CPU/high-memory mismatches.</td><td>Differences in active computation, working sets, caches, and allocations.</td><td>Swapping, page faults, causation, or application slowdown.</td></tr>
+<tr><td>Hourly category shares vary; 18.37% of valid consecutive 300-second pairs change CPU tier.</td><td>Resource monitoring may inform further load-balancing studies.</td><td>Job migrations, scheduler interventions, or end-user latency.</td></tr>
+</tbody></table></div>
+<p class="figure-caption">The trace has machine-level utilization, but not application response times, task-to-machine placement, kernel scheduling logs, or user experience measurements. Therefore high utilization is not, by itself, poor performance.</p>
+</section><section class="v12-summary" id="transition-discussion"><h3>Within-machine transitions are not scheduler transitions</h3><p>Among 185,982 valid pairs of observations spaced exactly 300 seconds apart, 34,165 (18.37%) moved between Team E’s low, medium and high CPU-usage categories. This demonstrates changes in measured CPU demand. It does <strong>not</strong> reveal why demand changed, whether a job migrated, or whether the cluster scheduler behaved well or poorly. Consecutive same-machine observations and the hourly-mean heatmap answer different questions.</p></section></section>
+<nav aria-label="Report page navigation" class="page-nav"><a href="results.html?v=15">← Previous: Results</a><span style="flex:1"></span><a href="conclusion.html?v=15">Next: Conclusion →</a></nav>
 </main>
-<footer class="page-footer"><span><span class="little-flower"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span> BlueTrace · Operating Systems Final Project</span><span>Designed for clarity · Validated with evidence, not assumptions. <span class="build-tag">v13</span></span></footer>
+<footer class="page-footer"><span><span class="little-flower"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span> BlueTrace · Operating Systems Final Project</span><span>Designed for clarity · Validated with evidence, not assumptions. <span class="build-tag">v15</span></span></footer>
 </div></div>
 <!-- Inline navigation fallback: hamburger menu still works if the assets folder is unavailable. -->
 <script>
@@ -479,7 +502,7 @@ a {color:#41698E}
 })();
 </script>
 <!-- Real data metadata is optional until analysis is completed. -->
-<script src="assets/results/results.js?v=13"></script>
+<script src="assets/results/results.js?v=15"></script>
 <script>
 (() => {
 'use strict';

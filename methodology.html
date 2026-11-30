@@ -325,7 +325,7 @@ a {color:#446F98}
 @media(max-width:800px){.v12-report-outline{grid-template-columns:repeat(2,minmax(0,1fr))}.v12-two-col{grid-template-columns:1fr}}
 @media(max-width:480px){.v12-report-outline{grid-template-columns:repeat(2,minmax(0,1fr))}.v12-summary{padding:15px}.v12-report-outline a{padding:10px;font-size:10px}}
 </style>
-<link href="assets/style.css?v=13" rel="stylesheet"/>
+<link href="assets/style.css?v=15" rel="stylesheet"/>
 <style>
 
 /* BlueTrace V11 — unified muted-blue interface; all source figure files untouched. */
@@ -388,6 +388,20 @@ a {color:#41698E}
 }
 </style>
 <style id="instructor-audit-v13">.side nav[aria-label="Instructor report outline"]{display:flex;flex-direction:column;gap:3px}.side nav[aria-label="Instructor report outline"] .nav-link{min-height:38px;padding-top:8px;padding-bottom:8px;font-size:12px;line-height:1.25}.side .side-bottom{position:static;margin-top:20px}.v12-summary{scroll-margin-top:78px}#what-we-learned,#conclusion,#research-questions,#reproduce,#references,#task4-transitions{scroll-margin-top:92px}.v12-summary ol{padding-left:22px;line-height:1.9;color:#52677d}.v12-summary ol li{margin-bottom:8px}.v12-table caption{text-align:left;padding:8px 0;color:#667f92}.nav-link .num{font-variant-numeric:tabular-nums}@media(max-width:900px){.side nav[aria-label="Instructor report outline"] .nav-link{font-size:13px;min-height:41px}}
+</style><style id="bt-v17-responsive">
+/* V17 guaranteed standalone responsive fixes: prevent large comparison tables from sizing page width. */
+.figure-grid {min-width:0;grid-template-columns:repeat(2,minmax(0,1fr))}
+.figure-grid > * {min-width:0}
+.v12-summary,.bt-audit-panel,.w1-section,.card,.figure-card {min-width:0;max-width:100%}
+.v12-scroll {display:block;box-sizing:border-box;width:100%;max-width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;border:1px solid #DDE6EC;border-radius:12px}
+.v12-scroll > table,.v12-scroll > .v12-table {width:100%;min-width:620px;border-collapse:collapse}
+.v12-scroll > table td,.v12-scroll > table th {padding:10px 12px;white-space:normal}
+pre,code {overflow-wrap:anywhere}
+@media(max-width:760px){.figure-grid{grid-template-columns:minmax(0,1fr)}.v12-summary,.bt-audit-panel{padding:15px}.container,.page-section,.content,.main{min-width:0}.figure-card{min-width:0;width:100%;box-sizing:border-box}}
+</style><style id="bt-v17-horizontal-guard">
+/* Prevent iPhone SE horizontal page scrolling; comparison tables themselves remain horizontally swipeable. */
+html,body{max-width:100%;overflow-x:clip}
+@supports not (overflow:clip){html,body{overflow-x:hidden}}
 </style></head>
 <body data-page="methodology" data-ui-version="11">
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -395,20 +409,20 @@ a {color:#41698E}
 <div class="app">
 <aside aria-hidden="false" aria-label="Report navigation" class="side" id="sidebar">
 <div class="sidebar-top">
-<a class="brand" href="index.html?v=13"><span aria-hidden="true" class="logo"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span><span><strong>BlueTrace</strong><small>AN OS RESOURCE STUDY</small></span></a>
+<a class="brand" href="index.html?v=15"><span aria-hidden="true" class="logo"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span><span><strong>BlueTrace</strong><small>AN OS RESOURCE STUDY</small></span></a>
 <button aria-label="Close navigation" class="menu-close" id="menuClose" type="button">×</button>
 </div>
 <div class="nav-caption">REPORT OUTLINE · 10 SECTIONS</div>
-<nav aria-label="Instructor report outline"><a class="nav-link" href="index.html?v=13#introduction"><span aria-hidden="true" class="nav-icon">⌂</span> Overview <span class="num">01</span></a>
-<a class="nav-link" href="index.html?v=13#research-questions"><span aria-hidden="true" class="nav-icon">?</span> Research questions <span class="num">02</span></a>
-<a class="nav-link" href="dataset.html?v=13#dataset"><span aria-hidden="true" class="nav-icon">▤</span> Dataset <span class="num">03</span></a>
-<a aria-current="page" class="nav-link active" href="methodology.html?v=13#methodology"><span aria-hidden="true" class="nav-icon">☷</span> Methodology <span class="num">04</span></a>
-<a class="nav-link" href="results.html?v=13#results"><span aria-hidden="true" class="nav-icon">▥</span> Results &amp; figures <span class="num">05</span></a>
-<a class="nav-link" href="discussion.html?v=13#discussion"><span aria-hidden="true" class="nav-icon">◇</span> Discussion <span class="num">06</span></a>
-<a class="nav-link" href="conclusion.html?v=13#what-we-learned"><span aria-hidden="true" class="nav-icon">✦</span> What we learned <span class="num">07</span></a>
-<a class="nav-link" href="conclusion.html?v=13#conclusion"><span aria-hidden="true" class="nav-icon">✧</span> Conclusion <span class="num">08</span></a>
-<a class="nav-link" href="references.html?v=13#reproduce"><span aria-hidden="true" class="nav-icon">↻</span> Reproduce <span class="num">09</span></a>
-<a class="nav-link" href="references.html?v=13#references"><span aria-hidden="true" class="nav-icon">↗</span> References <span class="num">10</span></a></nav>
+<nav aria-label="Instructor report outline"><a class="nav-link" href="index.html?v=15#introduction"><span aria-hidden="true" class="nav-icon">⌂</span> Overview <span class="num">01</span></a>
+<a class="nav-link" href="index.html?v=15#research-questions"><span aria-hidden="true" class="nav-icon">?</span> Research questions <span class="num">02</span></a>
+<a class="nav-link" href="dataset.html?v=15#dataset"><span aria-hidden="true" class="nav-icon">▤</span> Dataset <span class="num">03</span></a>
+<a aria-current="page" class="nav-link active" href="methodology.html?v=15#methodology"><span aria-hidden="true" class="nav-icon">☷</span> Methodology <span class="num">04</span></a>
+<a class="nav-link" href="results.html?v=15#results"><span aria-hidden="true" class="nav-icon">▥</span> Results &amp; figures <span class="num">05</span></a>
+<a class="nav-link" href="discussion.html?v=15#discussion"><span aria-hidden="true" class="nav-icon">◇</span> Discussion <span class="num">06</span></a>
+<a class="nav-link" href="conclusion.html?v=15#what-we-learned"><span aria-hidden="true" class="nav-icon">✦</span> What we learned <span class="num">07</span></a>
+<a class="nav-link" href="conclusion.html?v=15#conclusion"><span aria-hidden="true" class="nav-icon">✧</span> Conclusion <span class="num">08</span></a>
+<a class="nav-link" href="references.html?v=15#reproduce"><span aria-hidden="true" class="nav-icon">↻</span> Reproduce <span class="num">09</span></a>
+<a class="nav-link" href="references.html?v=15#references"><span aria-hidden="true" class="nav-icon">↗</span> References <span class="num">10</span></a></nav>
 <div class="side-bottom"><b>PROJECT STATUS</b><div class="tiny-status"><span class="dot"></span><span id="progress-label">Four analyses integrated · final review</span></div><p>Tasks 1–4, original figures, findings and reproducibility files are included. Final team review and presentation are still required.</p></div>
 </aside>
 <div class="main">
@@ -426,13 +440,24 @@ a {color:#41698E}
 <p class="w1-caption">Data source: <a download="" href="data/cleaned_server_usage.csv">retained CSV</a>. The script checks and copies the normalized rows without dropping the incomplete record.</p>
 </div>
 <div class="w1-section"><span class="kicker">TASK 4 / PROVIDED ANALYSIS METHOD</span><h3>Original Member E figures</h3><p class="report-prose">Figure 6 uses pairwise-complete CPU/memory records, groups each machine's mean CPU utilization by <code>timestamp // 3600</code>, and draws the matrix as a heatmap (vertical axis is the sorted machine-row index, not machine ID). Figure 7 divides the number of machines with an observation in each hour into Low (&lt;20%), Mid (20–&lt;40%) and High (≥40%) utilization categories, then reports category share in percent. The two images are preserved exactly as submitted.</p><p class="w1-caption">Note: the x-axis hour labels originate from absolute trace seconds divided by 3,600; they were not zero-shifted to the first recorded timestamp.</p></div><div class="w1-section" id="task3-method"><span class="kicker">TASK 3 / MEMBER D</span><h3>Full data, deterministic visualization sample</h3><p class="report-prose">Memory histogram: 187,963 non-missing observations, grouped into ten 10-percentage-point bins. CPU–memory correlation: 187,962 pairwise-complete records; Pearson and Spearman are computed on all available pairs. The 5,000 plotted points are selected without replacement with random seed 42, solely for readable display. Machine-level means are a separate aggregation of the same valid pairs.</p><p class="report-prose"><b>Definitions:</b> memory percentage and CPU percentage are machine-level utilization measures. Extreme mismatches use low &lt;30% and high ≥70%; these are *not* Team E's low/mid/high category thresholds. Neither correlation nor observed resource utilization measures application latency or establishes a scheduler policy.</p><pre class="w1-inlinecode">python analysis/member_d/scripts/analyze_memory.py --input data/cleaned_server_usage.csv --output analysis/member_d/analysis_data.json</pre><p class="w1-caption">The submitted Excel workbook has native charts. Its separate build script requires the team's Node.js artifact-tool runtime; the Python analysis script and the included JSON provide source data for reproducing the statistics and website figures.</p></div><section class="v12-summary"><h3>Verified analysis settings (Tasks 2–4)</h3><ul>
-<li><b>Task 2:</b> CPU histogram uses 5 percentage-point bins. Three time-series machines are selected by low, middle and high mean CPU utilization (IDs 478, 909 and 811). The selected-machine comparison is produced from Member C's CSV, not supplied as an original PNG.</li>
+<li><b>Task 2:</b> CPU histogram uses 5 percentage-point bins. Three time-series machines are selected by low, middle and high mean CPU utilization (IDs 478, 909 and 811). The all-machine mean histogram/boxplot (Figure 3), plus selected time-series machines (Figure 2) is produced from Member C's CSV, not supplied as an original PNG.</li>
 <li><b>Task 3:</b> Memory histogram uses 10 percentage-point bins. Full correlation uses 187,962 valid CPU–Memory pairs; a fixed-seed sample of 5,000 points is displayed for scatter visualization.</li>
 <li><b>Task 4:</b> Hourly machine mean CPU is used in the heatmap; category shares are Low &lt;20%, Mid 20% to &lt;40%, High ≥40%. Member D uses different &lt;30% and ≥70% thresholds for <i>extreme mismatch</i>; these are distinct analyses.</li>
-</ul><p>The figures support machine-level utilization descriptions but cannot reveal cluster scheduler placement decisions or prove application performance.</p></section><section class="v12-summary" id="transition-methodology"><h3>Task 4 · transition comparison design</h3><p>Beyond the hourly category-share plot, we compare each machine's consecutive CPU utilization observations exactly 300 seconds apart, using Team E's low &lt;20%, medium 20–&lt;40%, and high ≥40% thresholds. We discard non-300-second gaps and any pairs lacking CPU utilization. The resulting 3×3 transition matrix is reported in <a href="results.html?v=13#task4-transitions">Results · Table 4</a>. This is a separate, observation-level analysis rather than a claim of workload migration or scheduling intervention.</p></section></section>
-<nav aria-label="Report page navigation" class="page-nav"><a href="dataset.html?v=13">← Previous: Dataset</a><span style="flex:1"></span><a href="results.html?v=13">Next: Results →</a></nav>
+</ul><p>The figures support machine-level utilization descriptions but cannot reveal cluster scheduler placement decisions or prove application performance.</p></section><section class="v12-summary bt-audit-panel" id="comparison-units">
+<span class="kicker">METHODS · UNITS OF ANALYSIS</span>
+<h3>Three distinct levels of measurement</h3>
+<div class="v12-scroll"><table class="v12-table"><thead><tr><th>Display</th><th>Analysis unit</th><th>Denominator / definition</th></tr></thead><tbody>
+<tr><td>Figure 1 (CPU histogram)</td><td>Machine–time observation</td><td>187,962 valid CPU observations</td></tr>
+<tr><td>Figure 2 (time series)</td><td>Repeated samples of 3 selected machines</td><td>Actual timestamps; not representative of all machine trajectories</td></tr>
+<tr><td>Figure 3 (CPU histogram and boxplot)</td><td>One mean per distinct machine</td><td>1,310 machine means from Member C output</td></tr>
+<tr><td>Figure 5 (scatter)</td><td>5,000 sampled complete machine–time pairs</td><td>Correlations and mismatch rates computed on all 187,962 valid pairs</td></tr>
+<tr><td>Figure 7 (hourly categories)</td><td>Observed machine's average in each hour</td><td>Low &lt;20%, medium 20–&lt;40%, high ≥40%</td></tr>
+<tr><td>Table 4 (transitions)</td><td>Adjacent measurements on the same machine</td><td>185,982 valid pairs exactly 300 seconds apart</td></tr>
+</tbody></table></div><p class="figure-caption">Separating record-level, machine-level, and hourly summaries avoids treating different denominators as if they were the same statistic.</p>
+</section><section class="v12-summary" id="transition-methodology"><h3>Task 4 · transition comparison design</h3><p>Beyond the hourly category-share plot, we compare each machine's consecutive CPU utilization observations exactly 300 seconds apart, using Team E's low &lt;20%, medium 20–&lt;40%, and high ≥40% thresholds. We discard non-300-second gaps and any pairs lacking CPU utilization. The resulting 3×3 transition matrix is reported in <a href="results.html?v=15#task4-transitions">Results · Table 4</a>. This is a separate, observation-level analysis rather than a claim of workload migration or scheduling intervention.</p></section></section>
+<nav aria-label="Report page navigation" class="page-nav"><a href="dataset.html?v=15">← Previous: Dataset</a><span style="flex:1"></span><a href="results.html?v=15">Next: Results →</a></nav>
 </main>
-<footer class="page-footer"><span><span class="little-flower"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span> BlueTrace · Operating Systems Final Project</span><span>Designed for clarity · Validated with evidence, not assumptions. <span class="build-tag">v13</span></span></footer>
+<footer class="page-footer"><span><span class="little-flower"><svg aria-hidden="true" class="bt-spark-icon" focusable="false" viewbox="0 0 24 24"><path d="M12 1.5C12 7.35 16.65 12 22.5 12C16.65 12 12 16.65 12 22.5C12 16.65 7.35 12 1.5 12C7.35 12 12 7.35 12 1.5Z" fill="currentColor"></path></svg></span> BlueTrace · Operating Systems Final Project</span><span>Designed for clarity · Validated with evidence, not assumptions. <span class="build-tag">v15</span></span></footer>
 </div></div>
 <!-- Inline navigation fallback: hamburger menu still works if the assets folder is unavailable. -->
 <script>
@@ -483,7 +508,7 @@ a {color:#41698E}
 })();
 </script>
 <!-- Real data metadata is optional until analysis is completed. -->
-<script src="assets/results/results.js?v=13"></script>
+<script src="assets/results/results.js?v=15"></script>
 <script>
 (() => {
 'use strict';
