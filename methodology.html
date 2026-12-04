@@ -403,28 +403,30 @@ html,body{max-width:100%;overflow-x:clip}
 @supports not (overflow:clip){html,body{overflow-x:hidden}}
 </style>
 <style id="g8-back-to-top-style">
-/* Small scroll-to-top control, independent of the report navigation. */
 .g8-to-top {
-  position: fixed; right: 24px; bottom: 24px; z-index: 60;
-  width: 43px; height: 43px; display: grid; place-items: center;
+  position: fixed; right: 22px; bottom: 22px; z-index: 60;
+  width: 46px; height: 46px; display: grid; place-items: center;
   border: 1px solid #d4e0ea; border-radius: 14px;
   background: #f9fbfd; color: #476b8b;
-  box-shadow: 0 5px 18px rgba(41,63,84,.12);
-  font-size: 21px; font-weight: 600; line-height: 1;
-  cursor: pointer; transition: background .15s ease, transform .15s ease;
+  box-shadow: 0 5px 18px rgba(41,63,84,.13);
+  font-size: 22px; font-weight: 650; line-height: 1;
+  cursor: pointer;
+  opacity: 0; visibility: hidden; pointer-events: none;
+  transform: translateY(6px);
+  transition: opacity .18s ease, transform .18s ease, visibility .18s;
 }
-.g8-to-top[hidden] { display: none !important; }
-.g8-to-top:hover { background: #e9f0f6; transform: translateY(-2px); }
-.g8-to-top:focus-visible { outline: 3px solid #6a94ba; outline-offset: 3px; }
-@media (max-width: 700px) {
-  .g8-to-top { right: 16px; bottom: 18px; width: 42px; height: 42px; border-radius: 13px; }
+.g8-to-top.is-visible { opacity: 1; visibility: visible; pointer-events: auto; transform: none; }
+.g8-to-top:hover { background:#e9f0f6; }
+.g8-to-top:focus-visible { outline:3px solid #6a94ba; outline-offset:3px; }
+.g8-top-sentinel { position:absolute; top:0; left:0; height:1px; width:1px; pointer-events:none; }
+@media(max-width:700px) {
+ .g8-to-top { right: 16px; bottom: calc(22px + env(safe-area-inset-bottom, 0px)); width:44px; height:44px; border-radius:13px; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .g8-to-top { transition: none; }
-}
+@media(prefers-reduced-motion:reduce) { .g8-to-top {transition:none;} }
 </style>
 </head>
 <body data-page="methodology" data-ui-version="11">
+<span id="g8-top-sentinel" class="g8-top-sentinel" aria-hidden="true"></span>
 <a class="skip-link" href="#main-content">Skip to content</a>
 <div aria-hidden="true" class="scrim" id="scrim"></div>
 <div class="app">
@@ -558,18 +560,36 @@ document.querySelectorAll('[data-figure]').forEach(card=>{
 })();
 </script>
 
-<!-- Small floating back-to-top button; intentionally hidden near the page top. -->
-<button class="g8-to-top" type="button" aria-label="Back to top" title="Back to top" hidden>↑</button>
+<!-- Fixed Back to Top: available on every report page after scrolling -->
+<button class="g8-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 <script id="g8-back-to-top-script">
 (() => {
+  'use strict';
   const button = document.querySelector('.g8-to-top');
   if (!button) return;
-  const update = () => { button.hidden = window.scrollY < 320; };
-  window.addEventListener('scroll', update, { passive: true });
+  const topMarker = document.getElementById('g8-top-sentinel');
+  const scrollPosition = () => Math.max(
+    window.scrollY || window.pageYOffset || 0,
+    document.documentElement.scrollTop || 0,
+    document.body.scrollTop || 0
+  );
+  function update() { button.classList.toggle('is-visible', scrollPosition() > 4); }
+  window.addEventListener('scroll', update, {passive:true});
+  document.addEventListener('scroll', update, {passive:true, capture:true});
   window.addEventListener('pageshow', update);
+  window.addEventListener('resize', update);
+  if ('IntersectionObserver' in window && topMarker) {
+    const observer = new IntersectionObserver(() => update(), {threshold:0});
+    observer.observe(topMarker);
+  }
   button.addEventListener('click', () => {
-    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    window.scrollTo({ top: 0, behavior: reducedMotion ? 'instant' : 'smooth' });
+    const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+    const behavior = reduced ? 'auto' : 'smooth';
+    window.scrollTo({top:0,behavior});
+    // Covers mobile browsers that use the document scrolling element.
+    if (scrollPosition() > 0 && document.scrollingElement && document.scrollingElement !== document.documentElement) {
+      document.scrollingElement.scrollTo({top:0,behavior});
+    }
   });
   update();
 })();
