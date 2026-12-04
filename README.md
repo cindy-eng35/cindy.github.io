@@ -62,3 +62,8 @@ The contribution table appears on `references.html#contributions`; the landing p
 - Added an explicit Group F website and reproducibility takeaway at Conclusion. Updated C reproduction instructions.
 - All 8 Results images and 3 Dataset evidence screenshots embed the exact underlying PNG/JPG bytes. Original C and E supplied PNGs remain unchanged (Figure 3 is a *new integration plot*, with prior integration plot archived).
 - This website package can be uploaded to GitHub Pages; publication on the live URL remains a manual separate step.
+
+
+### Website navigation (2026-12-04)
+
+Results has one direct GitHub link for data/code, and all report pages include a discreet scroll-to-top button after scrolling. The analysis, figures, and site layout are unchanged.

@@ -401,7 +401,29 @@ pre,code {overflow-wrap:anywhere}
 /* Prevent iPhone SE horizontal page scrolling; comparison tables themselves remain horizontally swipeable. */
 html,body{max-width:100%;overflow-x:clip}
 @supports not (overflow:clip){html,body{overflow-x:hidden}}
-</style></head>
+</style>
+<style id="g8-back-to-top-style">
+/* Small scroll-to-top control, independent of the report navigation. */
+.g8-to-top {
+  position: fixed; right: 24px; bottom: 24px; z-index: 60;
+  width: 43px; height: 43px; display: grid; place-items: center;
+  border: 1px solid #d4e0ea; border-radius: 14px;
+  background: #f9fbfd; color: #476b8b;
+  box-shadow: 0 5px 18px rgba(41,63,84,.12);
+  font-size: 21px; font-weight: 600; line-height: 1;
+  cursor: pointer; transition: background .15s ease, transform .15s ease;
+}
+.g8-to-top[hidden] { display: none !important; }
+.g8-to-top:hover { background: #e9f0f6; transform: translateY(-2px); }
+.g8-to-top:focus-visible { outline: 3px solid #6a94ba; outline-offset: 3px; }
+@media (max-width: 700px) {
+  .g8-to-top { right: 16px; bottom: 18px; width: 42px; height: 42px; border-radius: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .g8-to-top { transition: none; }
+}
+</style>
+</head>
 <body data-page="references" data-ui-version="11">
 <a class="skip-link" href="#main-content">Skip to content</a>
 <div aria-hidden="true" class="scrim" id="scrim"></div>
@@ -520,6 +542,23 @@ document.querySelectorAll('[data-figure]').forEach(card=>{
  img.addEventListener('error',()=>card.classList.remove('ready'));
  img.src=`assets/results/${key}.png?v=${encodeURIComponent(report.generated_at||'1')}`;
 });
+})();
+</script>
+
+<!-- Small floating back-to-top button; intentionally hidden near the page top. -->
+<button class="g8-to-top" type="button" aria-label="Back to top" title="Back to top" hidden>↑</button>
+<script id="g8-back-to-top-script">
+(() => {
+  const button = document.querySelector('.g8-to-top');
+  if (!button) return;
+  const update = () => { button.hidden = window.scrollY < 320; };
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('pageshow', update);
+  button.addEventListener('click', () => {
+    const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reducedMotion ? 'instant' : 'smooth' });
+  });
+  update();
 })();
 </script>
 </body></html>
